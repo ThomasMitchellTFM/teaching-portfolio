@@ -14,3 +14,10 @@ From the repository root, run `python3 -m http.server 3000 --bind 127.0.0.1`. No
 - After site edits, check internal links, fragment targets, and local assets. Include all pages when shared navigation changes.
 - For layout or interaction changes, check narrow and wide screens and test keyboard navigation.
 - Check changed Google Drive embeds separately while signed out when possible. Report any sharing permissions you could not verify.
+
+## Portfolio maintenance
+
+- Read ROADMAP.md before planning portfolio changes. Update its checklist when work is completed or decisions change. Keep outstanding items until completed or explicitly dropped.
+- Never add personal email addresses, classroom recordings or identifying student details. Do not invent outcomes or present prospective qualifications as completed.
+- Check game versions, controls and sample contents against the current releases. Keep the sitemap and metadata aligned with published pages.
+- Preserve the project-prefixed paths in 404.html for nested errors. Test the research layout at 750px and mobile menu behavior with keyboard controls.

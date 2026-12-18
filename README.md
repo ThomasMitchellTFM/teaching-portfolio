@@ -1,18 +1,23 @@
 # Thomas Mitchell — Teaching Portfolio
 
-Static HTML portfolio, revised for a concise professional profile. No build tools or dependencies required.
+Static HTML, CSS and JavaScript. No dependencies or build step.
 
-## Preview and publish
+## Local development
 
-1. Extract the ZIP. Open `index.html` in your browser, or run `python -m http.server 8000` inside the extracted directory and open `http://localhost:8000`.
-2. In your existing repository, replace the previous site files with these files. **Delete obsolete files rather than simply uploading over them.** Ensure `.nojekyll` is at the root.
-3. Commit and push to your publishing branch. In GitHub Pages settings, use **Deploy from a branch → main → /(root)** if not already configured.
-4. Check your site in a signed-out browser.
+From the checkout run `python3 -m http.server 3000 --bind 127.0.0.1`. Check the homepage, desktop and mobile menus, credentials and classroom links. In Cloud, choose a free port if 3000 is occupied.
 
-If the previous site was publicly committed, deleting files does not erase older commits, caches or copies. Review repository history and remove sensitive material from it if necessary. Changing the public page files does not change the original Google Sites site or any externally hosted documents.
+## Editing and checks
 
-## Editing
+- Keep all page headers in sync, with a single current destination per content page. Shared styling and navigation live in `assets/css/style.css` and `assets/js/site.js`.
+- Keep normal links relative. The error page uses the project prefix so nested missing paths can recover. Test it under the project path, since Python's default server does not serve custom errors.
+- Check every internal link, anchor, asset and active navigation state. Try keyboard navigation, print, reduced motion, phone widths and 701–760px tablets.
+- Use signed-out checks for Drive links, embeds, research citations and both games. Check public folder contents and permissions before adding or changing documents. Deleting public files does not erase history or copies.
+- When updating a game, compare its released interface, built-in lesson and linked dataset. Refresh the screenshots using sample data. Knowledge Run has a local TSV under `assets/samples/`. Fact Drop links to a file maintained in its repository.
 
-Each page is plain HTML. Shared styling is in `assets/css/style.css`, and `assets/js/site.js` enhances the native navigation disclosures. When modifying navigation, update each page's header. All internal links are relative for compatibility with a project subdirectory.
+## Publication
 
-The site includes twelve content pages and a 404 page. Research text and teaching resource links are retained. Google Drive embeds remain externally hosted; their sharing settings, content, and privacy must be checked separately. Knowledge Run links point to the lowercase repository slug. The supplied CV is not bundled; only its portrait and relevant professional details were used. No contact addresses are included in the local site files.
+GitHub Pages serves the root of main with `.nojekyll`. Keep the canonical and sharing URLs, sitemap, structured data and 404 paths aligned with the deployment at https://thomasmitchelltfm.github.io/teaching-portfolio/. Exclude 404 from the sitemap. Review the deployed site signed out after publishing.
+
+## Planning future changes
+
+See [the portfolio roadmap](ROADMAP.md) for completed work, the next three phases, open decisions and review criteria.
